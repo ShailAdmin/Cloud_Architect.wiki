@@ -1,4 +1,4 @@
-Point to learn for AWS EC2 Instance
+# **Point to learn for AWS EC2 Instance**
 
 ### 1. **Launching an Instance**
    - **Choose AMI**: Select an Amazon Machine Image (AMI) that contains the operating system and software you need.
@@ -70,4 +70,3 @@ Point to learn for AWS EC2 Instance
    - **Test the New Instance**: Ensure that the instance in the target region is working as expected, including applications and network connectivity.
    - **Decommission Old Instance**: Once you have validated the new instance, terminate the old instance in the source region if no longer needed.
 
-These actions cover the essential steps for migrating an EC2 instance between AWS regions, ensuring a smooth transition with minimal disruption.
