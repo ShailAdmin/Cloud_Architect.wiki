@@ -1,5 +1,5 @@
 Learning AWS RDS (Relational Database Service) involves understanding the various features, capabilities, and best practices associated with managing relational databases in the cloud. Below are key areas you should focus on:
-### Key Areas to Learn for AWS RDS
+### Point to Learn for AWS RDS
 
 #### 1. **Introduction to AWS RDS**
    - **Overview**: Understand AWS RDS's role in managing relational databases in the cloud, automating tasks such as backups, patching, scaling, and replication.
