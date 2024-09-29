@@ -106,6 +106,4 @@ As a cloud architect, it's essential to have a comprehensive understanding of a 
 Learning these services and understanding how they interconnect and complement each other will help you design and implement robust, scalable, and secure cloud architectures.
 
 
-## Latest Updates from RSS Feed
-<iframe src="https://docs.aws.amazon.com/whitepapers/latest/aws-overview/aws-overview.rss" width="300" height="400" frameborder="0" scrolling="no"></iframe>
-
+[First Article Title](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/aws-overview.rss)
