@@ -92,15 +92,19 @@ As a cloud architect, it's essential to have a comprehensive understanding of a 
 51. **AWS Database Migration Service (DMS)**: Migrate databases to AWS.
 52. **AWS Application Migration Service (MGN)**: Migrate on-premises servers to AWS.
 53. **AWS Snowball**: Physical data transfer service.
+54. **AWS Migration Hub
+55. **AWS Elastic Disaster Recovery
+56. **AWS Transfer Family
+57. **AWS Data Sync 
 
 ### Edge Services
 
-54. **AWS Outposts**: Extend AWS infrastructure to on-premises locations.
-55. **AWS Wavelength**: Deliver ultra-low latency applications for 5G devices.
+58. **AWS Outposts**: Extend AWS infrastructure to on-premises locations.
+59. **AWS Wavelength**: Deliver ultra-low latency applications for 5G devices.
 
 ### Developer Tools
 
-56. **AWS CodeStar**: Unified interface for DevOps.
-57. **AWS X-Ray**: Analyze and debug production and distributed applications.
+60. **AWS CodeStar**: Unified interface for DevOps.
+61. **AWS X-Ray**: Analyze and debug production and distributed applications.
 
 Learning these services and understanding how they interconnect and complement each other will help you design and implement robust, scalable, and secure cloud architectures.
