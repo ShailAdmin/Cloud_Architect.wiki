@@ -11,11 +11,14 @@
 
 # Step 3 – Part 2
 
+![image](https://github.com/user-attachments/assets/a9aa1673-2d67-48d6-aa6f-bb4c6c3377d5)
 
 # Step 4: Verify your Account
-snap/Screenshot 1946-12-24 at 10.54.55 PM.png
+![image](https://github.com/user-attachments/assets/95492483-7202-4a4c-bcf6-f466db6f627c)
+
 # Step 5: Confirm you identity by entering your entering your mobile no
-![image](https://github.com/user-attachments/assets/3a06a27c-74f1-428d-88fc-8ddee58a4c8e)
+![image](https://github.com/user-attachments/assets/7710c642-97ec-4a78-ac8f-f1f3742ef7d1)
+
 
 # Step 6: Enter verification code ( OTP ) , which you receive on your mobile
 ![image](https://github.com/user-attachments/assets/18d81969-d507-4165-9b2d-a1c445ea5eb0)
