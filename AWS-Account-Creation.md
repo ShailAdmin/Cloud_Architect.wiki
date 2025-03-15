@@ -1,13 +1,36 @@
 Step 1:
 URL : https://aws.amazon.com/
+![image](https://github.com/user-attachments/assets/e34cf820-c012-47cc-b7f1-5e69646d1bd3)
+
 Step 2: Enter Contact Information
+![image](https://github.com/user-attachments/assets/ab255f80-f148-4ec9-929e-467ff42404d2)
+
 Step 3 – Part 1 – Enter Debit/Credit card Details
+![image](https://github.com/user-attachments/assets/f0a7e5a4-ace7-4cdf-af11-0f52d8e2bd73)
+
 Step 3 – Part 2
+![image](https://github.com/user-attachments/assets/24113245-86eb-4aa2-b3aa-25cc6829b9d5)
+
 Step 4: Verify your Account
+![image](https://github.com/user-attachments/assets/7d4d6368-2938-40f7-9cc4-cd27cba5dca5)
+
 Step 5: Confirm you identity by entering your entering your mobile no
+![image](https://github.com/user-attachments/assets/3a06a27c-74f1-428d-88fc-8ddee58a4c8e)
+
 Step 6: Enter verification code ( OTP ) , which you receive on your mobile
+![image](https://github.com/user-attachments/assets/a2ca9de6-1e09-4e7c-9c51-596c6605bc18)
+
 Step 7: Select Basic plan ( Free )
+![image](https://github.com/user-attachments/assets/e93ab752-c583-4227-9232-6e0b1cb87b1c)
+
 Step 8: Enter your role and interest
+![image](https://github.com/user-attachments/assets/78e7a4c3-a322-4117-9b6e-0b350dd85662)
+
 Step 9: Thank You
+![image](https://github.com/user-attachments/assets/64caf654-81a5-46d9-a06a-869265344438)
+
 Step 10: Login with your details
+![image](https://github.com/user-attachments/assets/80bbea30-a354-4d23-aae6-b8dedf4ceb38)
+
 Step 11: AWS Management Console
+![image](https://github.com/user-attachments/assets/f0c39f91-0144-4995-bfe6-196907c21116)
