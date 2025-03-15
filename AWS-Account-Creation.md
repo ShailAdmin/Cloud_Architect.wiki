@@ -10,14 +10,9 @@
 
 
 # Step 3 – Part 2
-![image](https://github.com/user-attachments/assets/eb672a2a-8add-479c-bad8-5b48da07277b)
+
 
 # Step 4: Verify your Account
-![image](https://github.com/user-attachments/assets/2cab17dd-47c0-4b29-883d-741a02500044)
-
-
-
-
 
 # Step 5: Confirm you identity by entering your entering your mobile no
 ![image](https://github.com/user-attachments/assets/3a06a27c-74f1-428d-88fc-8ddee58a4c8e)
