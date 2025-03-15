@@ -3,7 +3,8 @@ URL : https://aws.amazon.com/
 ![image](https://github.com/user-attachments/assets/e34cf820-c012-47cc-b7f1-5e69646d1bd3)
 
 Step 2: Enter Contact Information
-![image](https://github.com/user-attachments/assets/ab255f80-f148-4ec9-929e-467ff42404d2)
+![image](https://github.com/user-attachments/assets/2037e12d-0a4c-4fd1-a3bb-ab0d0ae7b86d)
+
 
 Step 3 – Part 1 – Enter Debit/Credit card Details
 ![image](https://github.com/user-attachments/assets/e5ca169e-dd38-477c-b6ae-c315d6c23e78)
