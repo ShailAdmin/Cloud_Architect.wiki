@@ -13,7 +13,8 @@
 ![image](https://github.com/user-attachments/assets/eb672a2a-8add-479c-bad8-5b48da07277b)
 
 # Step 4: Verify your Account
-![image](https://github.com/user-attachments/assets/24113245-86eb-4aa2-b3aa-25cc6829b9d5)
+![image](https://github.com/user-attachments/assets/2cab17dd-47c0-4b29-883d-741a02500044)
+
 
 
 
