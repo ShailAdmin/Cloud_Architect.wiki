@@ -6,7 +6,8 @@ Step 2: Enter Contact Information
 ![image](https://github.com/user-attachments/assets/ab255f80-f148-4ec9-929e-467ff42404d2)
 
 Step 3 – Part 1 – Enter Debit/Credit card Details
-![image](https://github.com/user-attachments/assets/f0a7e5a4-ace7-4cdf-af11-0f52d8e2bd73)
+![image](https://github.com/user-attachments/assets/e5ca169e-dd38-477c-b6ae-c315d6c23e78)
+
 
 Step 3 – Part 2
 ![image](https://github.com/user-attachments/assets/24113245-86eb-4aa2-b3aa-25cc6829b9d5)
