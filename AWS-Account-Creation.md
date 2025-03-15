@@ -13,7 +13,7 @@
 
 
 # Step 4: Verify your Account
-https://github.com/ShailAdmin/Cloud_Architect/blob/7a30be4218d307b0ab4415b81b6c00385720a693/snap/Screenshot%201946-12-24%20at%2010.54.55%E2%80%AFPM.png
+snap/Screenshot 1946-12-24 at 10.54.55 PM.png
 # Step 5: Confirm you identity by entering your entering your mobile no
 ![image](https://github.com/user-attachments/assets/3a06a27c-74f1-428d-88fc-8ddee58a4c8e)
 
