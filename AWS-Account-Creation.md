@@ -31,7 +31,8 @@
 ![image](https://github.com/user-attachments/assets/78e7a4c3-a322-4117-9b6e-0b350dd85662)
 
 # Step 9: Thank You
-![image](https://github.com/user-attachments/assets/64caf654-81a5-46d9-a06a-869265344438)
+![image](https://github.com/user-attachments/assets/a9cce42e-7954-469d-8de8-510e4a5e2cd0)
+
 
 # Step 10: Login with your details
 ![image](https://github.com/user-attachments/assets/80bbea30-a354-4d23-aae6-b8dedf4ceb38)
