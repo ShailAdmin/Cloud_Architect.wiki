@@ -25,7 +25,8 @@
 ![image](https://github.com/user-attachments/assets/a2ca9de6-1e09-4e7c-9c51-596c6605bc18)
 
 # Step 7: Select Basic plan ( Free )
-![image](https://github.com/user-attachments/assets/e93ab752-c583-4227-9232-6e0b1cb87b1c)
+![image](https://github.com/user-attachments/assets/d5332225-2003-426b-b124-c8974cae8fb8)
+
 
 # Step 8: Enter your role and interest
 ![image](https://github.com/user-attachments/assets/e0ec0c88-8402-40aa-a320-2738be19abb7)
