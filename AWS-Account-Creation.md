@@ -7,7 +7,7 @@
 
 
 # Step 3 – Part 1 – Enter Debit/Credit card Details
-![image](https://github.com/user-attachments/assets/52a50dfa-ad3e-43fa-9e90-d5df85141409)
+
 
 # Step 3 – Part 2
 ![image](https://github.com/user-attachments/assets/eb672a2a-8add-479c-bad8-5b48da07277b)
