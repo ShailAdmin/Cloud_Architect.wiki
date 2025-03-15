@@ -37,4 +37,5 @@
 ![image](https://github.com/user-attachments/assets/80bbea30-a354-4d23-aae6-b8dedf4ceb38)
 
 # Step 11: AWS Management Console
-![image](https://github.com/user-attachments/assets/f0c39f91-0144-4995-bfe6-196907c21116)
+![image](https://github.com/user-attachments/assets/5c82cd88-d8e8-4eea-9a4f-6ca059489629)
+
