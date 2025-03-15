@@ -28,7 +28,8 @@
 ![image](https://github.com/user-attachments/assets/e93ab752-c583-4227-9232-6e0b1cb87b1c)
 
 # Step 8: Enter your role and interest
-![image](https://github.com/user-attachments/assets/78e7a4c3-a322-4117-9b6e-0b350dd85662)
+![image](https://github.com/user-attachments/assets/e0ec0c88-8402-40aa-a320-2738be19abb7)
+
 
 # Step 9: Thank You
 ![image](https://github.com/user-attachments/assets/a9cce42e-7954-469d-8de8-510e4a5e2cd0)
