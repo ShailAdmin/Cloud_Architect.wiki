@@ -9,13 +9,13 @@ Step 2: Enter Contact Information
 Step 3 – Part 1 – Enter Debit/Credit card Details
 ![image](https://github.com/user-attachments/assets/52a50dfa-ad3e-43fa-9e90-d5df85141409)
 
-
+Step 3 – Part 2
+![image](https://github.com/user-attachments/assets/eb672a2a-8add-479c-bad8-5b48da07277b)
 
 Step 4: Verify your Account
 ![image](https://github.com/user-attachments/assets/24113245-86eb-4aa2-b3aa-25cc6829b9d5)
 
-Step 3 – Part 2
-![image](https://github.com/user-attachments/assets/eb672a2a-8add-479c-bad8-5b48da07277b)
+
 
 
 Step 5: Confirm you identity by entering your entering your mobile no
