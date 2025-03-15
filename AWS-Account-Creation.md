@@ -22,7 +22,8 @@
 ![image](https://github.com/user-attachments/assets/3a06a27c-74f1-428d-88fc-8ddee58a4c8e)
 
 # Step 6: Enter verification code ( OTP ) , which you receive on your mobile
-![image](https://github.com/user-attachments/assets/a2ca9de6-1e09-4e7c-9c51-596c6605bc18)
+![image](https://github.com/user-attachments/assets/18d81969-d507-4165-9b2d-a1c445ea5eb0)
+
 
 # Step 7: Select Basic plan ( Free )
 ![image](https://github.com/user-attachments/assets/d5332225-2003-426b-b124-c8974cae8fb8)
