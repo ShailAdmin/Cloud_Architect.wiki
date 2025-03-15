@@ -3,9 +3,7 @@
 ![image](https://github.com/user-attachments/assets/e34cf820-c012-47cc-b7f1-5e69646d1bd3)
 # Step 2: Enter Contact Information
 ![image](https://github.com/user-attachments/assets/2037e12d-0a4c-4fd1-a3bb-ab0d0ae7b86d)
-# Step 3 – Part 1 – Enter Debit/Credit card Details
-![image](https://github.com/user-attachments/assets/469cc86e-efa4-42eb-ab13-ad66d79e1849)
-# Step 3 – Part 2
+# Step 3 – Enter Debit/Credit Card Details
 ![image](https://github.com/user-attachments/assets/a9aa1673-2d67-48d6-aa6f-bb4c6c3377d5)
 # Step 4: Verify your Account
 ![image](https://github.com/user-attachments/assets/95492483-7202-4a4c-bcf6-f466db6f627c)
