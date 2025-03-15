@@ -16,7 +16,7 @@
 # Step 7: Select Basic plan ( Free )
 ![image](https://github.com/user-attachments/assets/d5332225-2003-426b-b124-c8974cae8fb8)
 # Step 8: Enter your role and interest
-![image](https://github.com/user-attachments/assets/e0ec0c88-8402-40aa-a320-2738be19abb7
+![image](https://github.com/user-attachments/assets/e0ec0c88-8402-40aa-a320-2738be19abb7)
 # Step 9: Thank You
 ![image](https://github.com/user-attachments/assets/a9cce42e-7954-469d-8de8-510e4a5e2cd0)
 # Step 10: Login with your details
