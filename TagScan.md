@@ -2,6 +2,9 @@
 
 Tech Stack :  Amazon EventBridge , Amazon SNS , Amazon Lambda, Python
 
+## Architectural view
+![](TaggScann.png)
+
 ## Step-1
 ### Create the SNS Topic
 ### Subscribe the SNS topic
